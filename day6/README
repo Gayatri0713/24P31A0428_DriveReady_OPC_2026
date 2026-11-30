@@ -1,0 +1,52 @@
+# Day 6 – LangGraph Tool Calling Agent
+
+## Objective
+To build an AI Tool Calling Agent using LangGraph, LangChain, and Groq. The agent uses external tools like Wikipedia and Arxiv to retrieve information and answer user queries.
+
+## Work Completed
+
+1. Installed the required Python libraries:
+   - LangGraph
+   - LangChain
+   - LangChain-Groq
+   - LangChain Community
+   - Wikipedia
+   - Arxiv
+
+2. Created a Wikipedia search tool to retrieve information about topics.
+
+3. Created an Arxiv search tool to find academic research papers.
+
+4. Developed a custom `search_arxiv` tool to retrieve research paper details, including title, authors, summary, and PDF link.
+
+5. Configured the Groq LLM using the `openai/gpt-oss-120b` model.
+
+6. Connected the Wikipedia and Arxiv tools to the Groq LLM using `bind_tools()`.
+
+7. Created a LangGraph workflow using:
+   - StateGraph
+   - Chatbot Node
+   - Tools Node
+   - ToolNode
+   - Conditional Edges
+
+8. Compiled the graph and tested the agent with:
+   - Virat Kohli information using Wikipedia.
+   - Large Language Models research papers using Arxiv.
+
+9. Visualized the LangGraph workflow using Mermaid.
+
+## Technologies Used
+- Python
+- LangChain
+- LangGraph
+- Groq API
+- Wikipedia API
+- Arxiv API
+- Google Colab
+
+## Outcome
+Successfully created and tested a LangGraph-based Tool Calling Agent that can use Wikipedia and Arxiv tools to retrieve information and answer user queries.
+
+## Learning
+Learned how to create custom tools, connect tools with an LLM, build workflows using LangGraph, implement conditional tool execution, and visualize an AI agent workflow.
